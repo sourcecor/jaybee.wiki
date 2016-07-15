@@ -25,3 +25,13 @@ every 2.minutes do  ## 每2分鐘執行一次
 end
 ```
 定義的方式參考 https://github.com/javan/whenever
+
+###部署
+專案使用 capistrano, 所以只要
+```ruby
+cap production deploy
+```
+就會部署成功後，對ubuntu crontab自動產生排程定義, 查看
+```ruby
+crontab -l
+```
