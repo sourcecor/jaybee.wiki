@@ -7,9 +7,9 @@ config.autoload_paths += Dir["#{Rails.root}/lib/assets/"]
 #Sample
 #FTP
 config = {
-  host: '52.192.165.51',
-  user: 'ubuntu',
-  password: 'ubuntu@Pass',
+  host: 'your.ip.address',
+  user: 'ftp_account',
+  password: 'ftp_password',
   port: 22,
   local_path: "#{Rails.root}/",
   directory_path: "/home/ubuntu/"
