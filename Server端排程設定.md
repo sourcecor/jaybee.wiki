@@ -1,4 +1,3 @@
-#Server端排程設定 
 ※環境 = (capistrano部署 + whenever(0.97) + rake(job) )
 ###工作定義
 使用rake，將副檔名(.rake)放置目錄(lib/tasks)
