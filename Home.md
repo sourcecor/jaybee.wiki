@@ -17,7 +17,7 @@ example：
 bundle exec rake daily:go
 ### 排程定義
 #修改 config/schedule.rb
-`every 2.minutes do  ## 每2分鐘執行一次`
+`every 2.minutes do  #每2分鐘執行一次`
   `rake 'daily:go'`
 `end`
 定義的方式參考 https://github.com/javan/whenever
