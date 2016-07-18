@@ -1,4 +1,3 @@
-# 捷幣API
 1.uLkJSon.pas copy到專案的資料夾 (處理回傳Json文件的工具)
 2.libeay32.dll ,ssleay32.dll copy到專案資料夾 (處理ssl的libray 和 indy 9.0搭)
 
